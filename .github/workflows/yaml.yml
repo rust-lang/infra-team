@@ -8,6 +8,8 @@ name: YAML
   pull_request:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   lint:
     name: Lint code

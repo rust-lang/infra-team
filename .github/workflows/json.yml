@@ -8,6 +8,8 @@ name: JSON
   pull_request:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   style:
     name: Check style
